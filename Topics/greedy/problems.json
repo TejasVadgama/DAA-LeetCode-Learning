@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T18:44:54.605Z",
+  "updatedAt": "2026-12-17T18:45:06.681Z",
   "problems": [
+    {
+      "frontendId": "976",
+      "title": "Largest Perimeter Triangle",
+      "slug": "largest-perimeter-triangle",
+      "problemName": "0976-largest-perimeter-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-perimeter-triangle/",
+      "folderPath": "0976-largest-perimeter-triangle/",
+      "readmePath": "0976-largest-perimeter-triangle/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0976-largest-perimeter-triangle.cpp",
+          "path": "0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.cpp",
+          "sha": "cf15ea354dab49a1ec68dd4b820bfcc5818d570f",
+          "lastSyncedAt": "2026-12-17T18:45:06.681Z"
+        }
+      ]
+    },
     {
       "frontendId": "1005",
       "title": "Maximize Sum Of Array After K Negations",
