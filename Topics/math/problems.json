@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T19:14:46.039Z",
+  "updatedAt": "2026-12-17T19:15:16.002Z",
   "problems": [
     {
       "frontendId": "372",
@@ -44,6 +44,26 @@
           "path": "0507-perfect-number/0507-perfect-number.cpp",
           "sha": "da63bef97cd4e470f6824746d72a7a9413f2029e",
           "lastSyncedAt": "2026-12-17T18:59:03.062Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "932",
+      "title": "Beautiful Array",
+      "slug": "beautiful-array",
+      "problemName": "0932-beautiful-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/beautiful-array/",
+      "folderPath": "0932-beautiful-array/",
+      "readmePath": "0932-beautiful-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0932-beautiful-array.cpp",
+          "path": "0932-beautiful-array/0932-beautiful-array.cpp",
+          "sha": "5bb26e8fbf65feb60cc2460e357205c7f8d597c0",
+          "lastSyncedAt": "2026-12-17T19:15:16.002Z"
         }
       ]
     },
