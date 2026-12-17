@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T19:11:42.612Z",
+  "updatedAt": "2026-12-17T19:12:27.554Z",
   "problems": [
     {
       "frontendId": "169",
@@ -104,6 +104,26 @@
           "path": "0889-construct-binary-tree-from-preorder-and-postorder-traversal/0889-construct-binary-tree-from-preorder-and-postorder-traversal.cpp",
           "sha": "7a555ee60ed890bc5aa0dc57cf20abb1a800b707",
           "lastSyncedAt": "2026-12-17T19:11:42.612Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1763",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "problemName": "1763-longest-nice-substring",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-nice-substring/",
+      "folderPath": "1763-longest-nice-substring/",
+      "readmePath": "1763-longest-nice-substring/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1763-longest-nice-substring.cpp",
+          "path": "1763-longest-nice-substring/1763-longest-nice-substring.cpp",
+          "sha": "5d193eb1252ac89d3ce55a6fa6eb8ecb1b6d20f0",
+          "lastSyncedAt": "2026-12-17T19:12:27.554Z"
         }
       ]
     },
