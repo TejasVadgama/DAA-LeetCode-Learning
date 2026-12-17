@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T18:59:30.729Z",
+  "updatedAt": "2026-12-17T18:59:35.404Z",
   "problems": [
     {
       "frontendId": "860",
@@ -203,7 +203,7 @@
           "filename": "2037-minimum-number-of-moves-to-seat-everyone.cpp",
           "path": "2037-minimum-number-of-moves-to-seat-everyone/2037-minimum-number-of-moves-to-seat-everyone.cpp",
           "sha": "2718ff7dc94adebc70ffa18eb84b99cbb47a6876",
-          "lastSyncedAt": "2026-12-17T18:42:40.247Z"
+          "lastSyncedAt": "2026-12-17T18:59:35.404Z"
         }
       ]
     },
