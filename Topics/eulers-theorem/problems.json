@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "eulers-theorem",
+    "name": "Euler's Theorem",
+    "tagId": "122047"
+  },
+  "updatedAt": "2026-12-17T19:10:14.565Z",
+  "problems": [
+    {
+      "frontendId": "372",
+      "title": "Super Pow",
+      "slug": "super-pow",
+      "problemName": "0372-super-pow",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/super-pow/",
+      "folderPath": "0372-super-pow/",
+      "readmePath": "0372-super-pow/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0372-super-pow.cpp",
+          "path": "0372-super-pow/0372-super-pow.cpp",
+          "sha": "449b6b32387188294013d8cd186d2147c20a7dc3",
+          "lastSyncedAt": "2026-12-17T19:10:14.565Z"
+        }
+      ]
+    }
+  ]
+}
