@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T19:14:21.110Z",
+  "updatedAt": "2026-12-17T19:14:46.039Z",
   "problems": [
     {
       "frontendId": "148",
@@ -324,6 +324,26 @@
           "path": "0912-sort-an-array/0912-sort-an-array.cpp",
           "sha": "c28458323d4ef40267ed46b2dfe98a5b15d6c5ed",
           "lastSyncedAt": "2026-12-17T19:11:59.126Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "problemName": "0973-k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "folderPath": "0973-k-closest-points-to-origin/",
+      "readmePath": "0973-k-closest-points-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0973-k-closest-points-to-origin.cpp",
+          "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.cpp",
+          "sha": "15e5717d4b1343a5ef96835b694803d5dd767e18",
+          "lastSyncedAt": "2026-12-17T19:14:46.039Z"
         }
       ]
     },
