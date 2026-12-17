@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T19:13:56.429Z",
+  "updatedAt": "2026-12-17T19:15:48.558Z",
   "problems": [
     {
       "frontendId": "1738",
@@ -64,6 +64,26 @@
           "path": "3653-xor-after-range-multiplication-queries-i/3653-xor-after-range-multiplication-queries-i.cpp",
           "sha": "f3a5ad82f72b20be2faf3e2f173c2f8ccda7a08f",
           "lastSyncedAt": "2026-12-17T19:13:41.206Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "3719-longest-balanced-subarray-i/",
+      "readmePath": "3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3719-longest-balanced-subarray-i.cpp",
+          "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.cpp",
+          "sha": "6f30b221a93f53277a1fd825977b3279e02dd6cb",
+          "lastSyncedAt": "2026-12-17T19:15:48.558Z"
         }
       ]
     }
