@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:04:44.172Z",
+  "updatedAt": "2026-12-17T19:05:13.630Z",
   "problems": [
     {
       "frontendId": "455",
@@ -444,6 +444,26 @@
           "path": "2900-longest-unequal-adjacent-groups-subsequence-i/2900-longest-unequal-adjacent-groups-subsequence-i.cpp",
           "sha": "dfcf5995a1d7e81bb887fefbed96eda29b1e5151",
           "lastSyncedAt": "2026-12-17T19:04:44.172Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3074",
+      "title": "Apple Redistribution into Boxes",
+      "slug": "apple-redistribution-into-boxes",
+      "problemName": "3074-apple-redistribution-into-boxes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/apple-redistribution-into-boxes/",
+      "folderPath": "3074-apple-redistribution-into-boxes/",
+      "readmePath": "3074-apple-redistribution-into-boxes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3074-apple-redistribution-into-boxes.cpp",
+          "path": "3074-apple-redistribution-into-boxes/3074-apple-redistribution-into-boxes.cpp",
+          "sha": "6cdc62183650d0b51d253f2cd0ccb6afaf43124e",
+          "lastSyncedAt": "2026-12-17T19:05:13.630Z"
         }
       ]
     }
