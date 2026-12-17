@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T19:06:32.820Z",
+  "updatedAt": "2026-12-17T19:07:18.234Z",
   "problems": [
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "0409-longest-palindrome/",
+      "readmePath": "0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0409-longest-palindrome.cpp",
+          "path": "0409-longest-palindrome/0409-longest-palindrome.cpp",
+          "sha": "197d22c919a31b93680bd9ff3d34242a633152bc",
+          "lastSyncedAt": "2026-12-17T19:07:18.234Z"
+        }
+      ]
+    },
     {
       "frontendId": "2357",
       "title": "Make Array Zero by Subtracting Equal Amounts",
