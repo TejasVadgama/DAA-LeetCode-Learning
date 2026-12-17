@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:01:21.643Z",
+  "updatedAt": "2026-12-17T19:01:39.114Z",
   "problems": [
+    {
+      "frontendId": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "problemName": "0605-can-place-flowers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/can-place-flowers/",
+      "folderPath": "0605-can-place-flowers/",
+      "readmePath": "0605-can-place-flowers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0605-can-place-flowers.cpp",
+          "path": "0605-can-place-flowers/0605-can-place-flowers.cpp",
+          "sha": "792e98cecac91227148915f9f0cab01822dc5847",
+          "lastSyncedAt": "2026-12-17T19:01:39.114Z"
+        }
+      ]
+    },
     {
       "frontendId": "860",
       "title": "Lemonade Change",
