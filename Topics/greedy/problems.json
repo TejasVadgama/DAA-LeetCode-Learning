@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T19:02:01.294Z",
+  "updatedAt": "2026-12-17T19:02:17.476Z",
   "problems": [
     {
       "frontendId": "455",
@@ -504,6 +504,26 @@
           "path": "2259-remove-digit-from-number-to-maximize-result/2259-remove-digit-from-number-to-maximize-result.cpp",
           "sha": "6b2aa682c83fd18ef453ee4fc0f78602a214832b",
           "lastSyncedAt": "2026-12-17T18:59:05.766Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2335",
+      "title": "Minimum Amount of Time to Fill Cups",
+      "slug": "minimum-amount-of-time-to-fill-cups",
+      "problemName": "2335-minimum-amount-of-time-to-fill-cups",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/",
+      "folderPath": "2335-minimum-amount-of-time-to-fill-cups/",
+      "readmePath": "2335-minimum-amount-of-time-to-fill-cups/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2335-minimum-amount-of-time-to-fill-cups.cpp",
+          "path": "2335-minimum-amount-of-time-to-fill-cups/2335-minimum-amount-of-time-to-fill-cups.cpp",
+          "sha": "aba5b43089f5aba3f8b5bf6ab0581662a99a93a4",
+          "lastSyncedAt": "2026-12-17T19:02:17.476Z"
         }
       ]
     }
