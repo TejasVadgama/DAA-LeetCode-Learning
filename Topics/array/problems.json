@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:00:53.106Z",
+  "updatedAt": "2026-12-17T19:00:59.654Z",
   "problems": [
     {
       "frontendId": "860",
@@ -63,7 +63,7 @@
           "filename": "0976-largest-perimeter-triangle.cpp",
           "path": "0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.cpp",
           "sha": "cf15ea354dab49a1ec68dd4b820bfcc5818d570f",
-          "lastSyncedAt": "2026-12-17T18:45:06.681Z"
+          "lastSyncedAt": "2026-12-17T19:00:59.654Z"
         }
       ]
     },
