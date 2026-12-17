@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "tree",
+    "name": "Tree",
+    "tagId": "20"
+  },
+  "updatedAt": "2026-12-17T19:10:48.006Z",
+  "problems": [
+    {
+      "frontendId": "427",
+      "title": "Construct Quad Tree",
+      "slug": "construct-quad-tree",
+      "problemName": "0427-construct-quad-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-quad-tree/",
+      "folderPath": "0427-construct-quad-tree/",
+      "readmePath": "0427-construct-quad-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0427-construct-quad-tree.cpp",
+          "path": "0427-construct-quad-tree/0427-construct-quad-tree.cpp",
+          "sha": "95b72a2fbe3a646b0cf5f473da65e59e89ae6e68",
+          "lastSyncedAt": "2026-12-17T19:10:48.006Z"
+        }
+      ]
+    }
+  ]
+}
