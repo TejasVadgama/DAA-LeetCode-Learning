@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T19:05:01.732Z",
+  "updatedAt": "2026-12-17T19:07:01.515Z",
   "problems": [
     {
       "frontendId": "507",
@@ -244,6 +244,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "sha": "97f133d07bcca129b9ecc041d5dd3333ebb03151",
           "lastSyncedAt": "2026-12-17T19:05:01.732Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4000",
+      "title": "Largest Integer With Given Digit Sum",
+      "slug": "largest-integer-with-given-digit-sum",
+      "problemName": "4000-largest-integer-with-given-digit-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-integer-with-given-digit-sum/",
+      "folderPath": "4000-largest-integer-with-given-digit-sum/",
+      "readmePath": "4000-largest-integer-with-given-digit-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "4000-largest-integer-with-given-digit-sum.cpp",
+          "path": "4000-largest-integer-with-given-digit-sum/4000-largest-integer-with-given-digit-sum.cpp",
+          "sha": "b079b6e55b888f66fe07c660004559518b3372c0",
+          "lastSyncedAt": "2026-12-17T19:07:01.515Z"
         }
       ]
     }
