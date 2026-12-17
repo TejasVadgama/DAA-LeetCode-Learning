@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T19:02:57.293Z",
+  "updatedAt": "2026-12-17T19:03:06.641Z",
   "problems": [
     {
       "frontendId": "455",
@@ -564,6 +564,26 @@
           "path": "2383-minimum-hours-of-training-to-win-a-competition/2383-minimum-hours-of-training-to-win-a-competition.cpp",
           "sha": "79438a519a5dc8fc4e9e5f8c6dc73eebd6ac2193",
           "lastSyncedAt": "2026-12-17T19:02:57.293Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2389",
+      "title": "Longest Subsequence With Limited Sum",
+      "slug": "longest-subsequence-with-limited-sum",
+      "problemName": "2389-longest-subsequence-with-limited-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-with-limited-sum/",
+      "folderPath": "2389-longest-subsequence-with-limited-sum/",
+      "readmePath": "2389-longest-subsequence-with-limited-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2389-longest-subsequence-with-limited-sum.cpp",
+          "path": "2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.cpp",
+          "sha": "dfe5ce71824ee76f5c6485f5e683216c59c4ec98",
+          "lastSyncedAt": "2026-12-17T19:03:06.641Z"
         }
       ]
     }
