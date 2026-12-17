@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T19:11:42.612Z",
+  "updatedAt": "2026-12-17T19:11:59.126Z",
   "problems": [
     {
       "frontendId": "148",
@@ -304,6 +304,26 @@
           "path": "0889-construct-binary-tree-from-preorder-and-postorder-traversal/0889-construct-binary-tree-from-preorder-and-postorder-traversal.cpp",
           "sha": "7a555ee60ed890bc5aa0dc57cf20abb1a800b707",
           "lastSyncedAt": "2026-12-17T19:11:42.612Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "problemName": "0912-sort-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-an-array/",
+      "folderPath": "0912-sort-an-array/",
+      "readmePath": "0912-sort-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0912-sort-an-array.cpp",
+          "path": "0912-sort-an-array/0912-sort-an-array.cpp",
+          "sha": "c28458323d4ef40267ed46b2dfe98a5b15d6c5ed",
+          "lastSyncedAt": "2026-12-17T19:11:59.126Z"
         }
       ]
     }
