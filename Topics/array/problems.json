@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:05:35.422Z",
+  "updatedAt": "2026-12-17T19:05:49.039Z",
   "problems": [
     {
       "frontendId": "455",
@@ -484,6 +484,26 @@
           "path": "3402-minimum-operations-to-make-columns-strictly-increasing/3402-minimum-operations-to-make-columns-strictly-increasing.cpp",
           "sha": "9fcc7ad29571a10e5ba8c6789278898da143672f",
           "lastSyncedAt": "2026-12-17T19:05:35.422Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3487",
+      "title": "Maximum Unique Subarray Sum After Deletion",
+      "slug": "maximum-unique-subarray-sum-after-deletion",
+      "problemName": "3487-maximum-unique-subarray-sum-after-deletion",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-unique-subarray-sum-after-deletion/",
+      "folderPath": "3487-maximum-unique-subarray-sum-after-deletion/",
+      "readmePath": "3487-maximum-unique-subarray-sum-after-deletion/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3487-maximum-unique-subarray-sum-after-deletion.cpp",
+          "path": "3487-maximum-unique-subarray-sum-after-deletion/3487-maximum-unique-subarray-sum-after-deletion.cpp",
+          "sha": "69531df4cdbf4d90a6c851d8e41eef35ef4ed26c",
+          "lastSyncedAt": "2026-12-17T19:05:49.039Z"
         }
       ]
     }
