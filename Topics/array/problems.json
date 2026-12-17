@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:14:46.039Z",
+  "updatedAt": "2026-12-17T19:15:16.002Z",
   "problems": [
     {
       "frontendId": "169",
@@ -284,6 +284,26 @@
           "path": "0912-sort-an-array/0912-sort-an-array.cpp",
           "sha": "c28458323d4ef40267ed46b2dfe98a5b15d6c5ed",
           "lastSyncedAt": "2026-12-17T19:11:59.126Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "932",
+      "title": "Beautiful Array",
+      "slug": "beautiful-array",
+      "problemName": "0932-beautiful-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/beautiful-array/",
+      "folderPath": "0932-beautiful-array/",
+      "readmePath": "0932-beautiful-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0932-beautiful-array.cpp",
+          "path": "0932-beautiful-array/0932-beautiful-array.cpp",
+          "sha": "5bb26e8fbf65feb60cc2460e357205c7f8d597c0",
+          "lastSyncedAt": "2026-12-17T19:15:16.002Z"
         }
       ]
     },
