@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T18:59:13.422Z",
+  "updatedAt": "2026-12-17T18:59:44.796Z",
   "problems": [
     {
       "frontendId": "942",
@@ -123,7 +123,7 @@
           "filename": "2027-minimum-moves-to-convert-string.cpp",
           "path": "2027-minimum-moves-to-convert-string/2027-minimum-moves-to-convert-string.cpp",
           "sha": "4c892ed9da2cf1894a8ec2a85ea402f3c00ee2e1",
-          "lastSyncedAt": "2026-12-17T18:42:56.631Z"
+          "lastSyncedAt": "2026-12-17T18:59:44.796Z"
         }
       ]
     },
