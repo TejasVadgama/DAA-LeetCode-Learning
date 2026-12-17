@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-17T19:11:04.940Z",
+  "updatedAt": "2026-12-17T19:11:13.129Z",
   "problems": [
     {
       "frontendId": "427",
@@ -44,6 +44,26 @@
           "path": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees/0558-logical-or-of-two-binary-grids-represented-as-quad-trees.cpp",
           "sha": "13efc5634ab6421123ccac4c24589cc74b6b267a",
           "lastSyncedAt": "2026-12-17T19:11:04.940Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "654",
+      "title": "Maximum Binary Tree",
+      "slug": "maximum-binary-tree",
+      "problemName": "0654-maximum-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-binary-tree/",
+      "folderPath": "0654-maximum-binary-tree/",
+      "readmePath": "0654-maximum-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0654-maximum-binary-tree.cpp",
+          "path": "0654-maximum-binary-tree/0654-maximum-binary-tree.cpp",
+          "sha": "de6f272d62d8ccd3a2f910651a371a93c54d495c",
+          "lastSyncedAt": "2026-12-17T19:11:13.129Z"
         }
       ]
     }
