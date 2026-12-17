@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T19:02:34.323Z",
+  "updatedAt": "2026-12-17T19:13:41.206Z",
   "problems": [
     {
       "frontendId": "2357",
@@ -24,6 +24,26 @@
           "path": "2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts.cpp",
           "sha": "c6b0bf29e997a4d620e13daea646edf8988e7e82",
           "lastSyncedAt": "2026-12-17T19:02:34.323Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3653",
+      "title": "XOR After Range Multiplication Queries I",
+      "slug": "xor-after-range-multiplication-queries-i",
+      "problemName": "3653-xor-after-range-multiplication-queries-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-after-range-multiplication-queries-i/",
+      "folderPath": "3653-xor-after-range-multiplication-queries-i/",
+      "readmePath": "3653-xor-after-range-multiplication-queries-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3653-xor-after-range-multiplication-queries-i.cpp",
+          "path": "3653-xor-after-range-multiplication-queries-i/3653-xor-after-range-multiplication-queries-i.cpp",
+          "sha": "f3a5ad82f72b20be2faf3e2f173c2f8ccda7a08f",
+          "lastSyncedAt": "2026-12-17T19:13:41.206Z"
         }
       ]
     }
