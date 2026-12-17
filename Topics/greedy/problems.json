@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T19:03:06.641Z",
+  "updatedAt": "2026-12-17T19:03:25.642Z",
   "problems": [
     {
       "frontendId": "455",
@@ -584,6 +584,26 @@
           "path": "2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.cpp",
           "sha": "dfe5ce71824ee76f5c6485f5e683216c59c4ec98",
           "lastSyncedAt": "2026-12-17T19:03:06.641Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2566",
+      "title": "Maximum Difference by Remapping a Digit",
+      "slug": "maximum-difference-by-remapping-a-digit",
+      "problemName": "2566-maximum-difference-by-remapping-a-digit",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-difference-by-remapping-a-digit/",
+      "folderPath": "2566-maximum-difference-by-remapping-a-digit/",
+      "readmePath": "2566-maximum-difference-by-remapping-a-digit/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2566-maximum-difference-by-remapping-a-digit.cpp",
+          "path": "2566-maximum-difference-by-remapping-a-digit/2566-maximum-difference-by-remapping-a-digit.cpp",
+          "sha": "5aa64478b8f6dde98aed6c2c4cae624a77b11ee9",
+          "lastSyncedAt": "2026-12-17T19:03:25.642Z"
         }
       ]
     }
