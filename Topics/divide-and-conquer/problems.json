@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T19:08:53.353Z",
+  "updatedAt": "2026-12-17T19:09:08.103Z",
   "problems": [
     {
       "frontendId": "148",
@@ -124,6 +124,26 @@
           "path": "0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.cpp",
           "sha": "865bb1db80f8dd2a87c57abb48a782fb1c85e0aa",
           "lastSyncedAt": "2026-12-17T19:08:53.353Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "307",
+      "title": "Range Sum Query - Mutable",
+      "slug": "range-sum-query-mutable",
+      "problemName": "0307-range-sum-query-mutable",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-mutable/",
+      "folderPath": "0307-range-sum-query-mutable/",
+      "readmePath": "0307-range-sum-query-mutable/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0307-range-sum-query-mutable.cpp",
+          "path": "0307-range-sum-query-mutable/0307-range-sum-query-mutable.cpp",
+          "sha": "8005c0beb9008be494a8dd427cb4421678c233ac",
+          "lastSyncedAt": "2026-12-17T19:09:08.103Z"
         }
       ]
     }
