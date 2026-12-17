@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:20:13.607Z",
+  "updatedAt": "2026-12-17T19:20:25.025Z",
   "problems": [
     {
       "frontendId": "35",
@@ -44,6 +44,26 @@
           "path": "0053-maximum-subarray/0053-maximum-subarray.cpp",
           "sha": "f0e3b099e9bbb043cbcf1634eaaa91ebff1d586a",
           "lastSyncedAt": "2026-12-17T19:19:07.430Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "0066-plus-one/",
+      "readmePath": "0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0066-plus-one.cpp",
+          "path": "0066-plus-one/0066-plus-one.cpp",
+          "sha": "6ec3cf8962bc9278bbdb2c63e4999b27a9b9b71c",
+          "lastSyncedAt": "2026-12-17T19:20:25.025Z"
         }
       ]
     },
