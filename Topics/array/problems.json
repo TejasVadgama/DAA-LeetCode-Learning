@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:05:13.630Z",
+  "updatedAt": "2026-12-17T19:05:35.422Z",
   "problems": [
     {
       "frontendId": "455",
@@ -464,6 +464,26 @@
           "path": "3074-apple-redistribution-into-boxes/3074-apple-redistribution-into-boxes.cpp",
           "sha": "6cdc62183650d0b51d253f2cd0ccb6afaf43124e",
           "lastSyncedAt": "2026-12-17T19:05:13.630Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3402",
+      "title": "Minimum Operations to Make Columns Strictly Increasing",
+      "slug": "minimum-operations-to-make-columns-strictly-increasing",
+      "problemName": "3402-minimum-operations-to-make-columns-strictly-increasing",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-columns-strictly-increasing/",
+      "folderPath": "3402-minimum-operations-to-make-columns-strictly-increasing/",
+      "readmePath": "3402-minimum-operations-to-make-columns-strictly-increasing/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3402-minimum-operations-to-make-columns-strictly-increasing.cpp",
+          "path": "3402-minimum-operations-to-make-columns-strictly-increasing/3402-minimum-operations-to-make-columns-strictly-increasing.cpp",
+          "sha": "9fcc7ad29571a10e5ba8c6789278898da143672f",
+          "lastSyncedAt": "2026-12-17T19:05:35.422Z"
         }
       ]
     }
