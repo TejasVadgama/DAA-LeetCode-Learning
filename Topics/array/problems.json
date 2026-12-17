@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:02:01.294Z",
+  "updatedAt": "2026-12-17T19:02:17.476Z",
   "problems": [
     {
       "frontendId": "455",
@@ -304,6 +304,26 @@
           "path": "2144-minimum-cost-of-buying-candies-with-discount/2144-minimum-cost-of-buying-candies-with-discount.cpp",
           "sha": "218eb8f53480fc4811a0a76212dc4c079c517446",
           "lastSyncedAt": "2026-12-17T18:59:24.123Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2335",
+      "title": "Minimum Amount of Time to Fill Cups",
+      "slug": "minimum-amount-of-time-to-fill-cups",
+      "problemName": "2335-minimum-amount-of-time-to-fill-cups",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/",
+      "folderPath": "2335-minimum-amount-of-time-to-fill-cups/",
+      "readmePath": "2335-minimum-amount-of-time-to-fill-cups/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2335-minimum-amount-of-time-to-fill-cups.cpp",
+          "path": "2335-minimum-amount-of-time-to-fill-cups/2335-minimum-amount-of-time-to-fill-cups.cpp",
+          "sha": "aba5b43089f5aba3f8b5bf6ab0581662a99a93a4",
+          "lastSyncedAt": "2026-12-17T19:02:17.476Z"
         }
       ]
     }
