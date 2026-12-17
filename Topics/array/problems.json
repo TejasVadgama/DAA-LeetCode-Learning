@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T18:42:40.247Z",
+  "updatedAt": "2026-12-17T18:43:28.314Z",
   "problems": [
+    {
+      "frontendId": "1827",
+      "title": "Minimum Operations to Make the Array Increasing",
+      "slug": "minimum-operations-to-make-the-array-increasing",
+      "problemName": "1827-minimum-operations-to-make-the-array-increasing",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/",
+      "folderPath": "1827-minimum-operations-to-make-the-array-increasing/",
+      "readmePath": "1827-minimum-operations-to-make-the-array-increasing/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1827-minimum-operations-to-make-the-array-increasing.cpp",
+          "path": "1827-minimum-operations-to-make-the-array-increasing/1827-minimum-operations-to-make-the-array-increasing.cpp",
+          "sha": "93c3263c3e7f9a329eee9253fdc5c6732ffdcfab",
+          "lastSyncedAt": "2026-12-17T18:43:28.314Z"
+        }
+      ]
+    },
     {
       "frontendId": "2037",
       "title": "Minimum Number of Moves to Seat Everyone",
