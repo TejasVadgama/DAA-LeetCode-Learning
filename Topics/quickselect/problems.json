@@ -5,7 +5,7 @@
     "name": "Quickselect",
     "tagId": "61069"
   },
-  "updatedAt": "2026-12-17T19:09:31.951Z",
+  "updatedAt": "2026-12-17T19:09:49.942Z",
   "problems": [
     {
       "frontendId": "215",
@@ -44,6 +44,26 @@
           "path": "0324-wiggle-sort-ii/0324-wiggle-sort-ii.cpp",
           "sha": "087bd3173852700cf78882ddbe9a2162cf1a56c3",
           "lastSyncedAt": "2026-12-17T19:09:31.951Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0347-top-k-frequent-elements.cpp",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp",
+          "sha": "e4f14c23bfb9e07eb9dc6ed3b623ee48e2cd5359",
+          "lastSyncedAt": "2026-12-17T19:09:49.942Z"
         }
       ]
     }
