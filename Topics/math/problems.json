@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T18:45:06.681Z",
+  "updatedAt": "2026-12-17T18:59:03.062Z",
   "problems": [
     {
       "frontendId": "507",
@@ -23,7 +23,7 @@
           "filename": "0507-perfect-number.cpp",
           "path": "0507-perfect-number/0507-perfect-number.cpp",
           "sha": "da63bef97cd4e470f6824746d72a7a9413f2029e",
-          "lastSyncedAt": "2026-12-17T18:41:27.536Z"
+          "lastSyncedAt": "2026-12-17T18:59:03.062Z"
         }
       ]
     },
