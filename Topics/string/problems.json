@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T18:59:44.796Z",
+  "updatedAt": "2026-12-17T18:59:49.564Z",
   "problems": [
     {
       "frontendId": "942",
@@ -103,7 +103,7 @@
           "filename": "1974-minimum-time-to-type-word-using-special-typewriter.cpp",
           "path": "1974-minimum-time-to-type-word-using-special-typewriter/1974-minimum-time-to-type-word-using-special-typewriter.cpp",
           "sha": "c757d3320566720e0d468a59735e6a109791eb1c",
-          "lastSyncedAt": "2026-12-17T18:43:07.288Z"
+          "lastSyncedAt": "2026-12-17T18:59:49.564Z"
         }
       ]
     },
