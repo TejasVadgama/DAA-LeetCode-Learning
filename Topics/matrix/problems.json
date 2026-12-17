@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T19:13:28.830Z",
+  "updatedAt": "2026-12-17T19:13:56.429Z",
   "problems": [
     {
       "frontendId": "240",
@@ -44,6 +44,26 @@
           "path": "0427-construct-quad-tree/0427-construct-quad-tree.cpp",
           "sha": "95b72a2fbe3a646b0cf5f473da65e59e89ae6e68",
           "lastSyncedAt": "2026-12-17T19:10:48.006Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1738",
+      "title": "Find Kth Largest XOR Coordinate Value",
+      "slug": "find-kth-largest-xor-coordinate-value",
+      "problemName": "1738-find-kth-largest-xor-coordinate-value",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-kth-largest-xor-coordinate-value/",
+      "folderPath": "1738-find-kth-largest-xor-coordinate-value/",
+      "readmePath": "1738-find-kth-largest-xor-coordinate-value/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1738-find-kth-largest-xor-coordinate-value.cpp",
+          "path": "1738-find-kth-largest-xor-coordinate-value/1738-find-kth-largest-xor-coordinate-value.cpp",
+          "sha": "991d0798e07c08882990596891343c89be3e7c5f",
+          "lastSyncedAt": "2026-12-17T19:13:56.429Z"
         }
       ]
     },
