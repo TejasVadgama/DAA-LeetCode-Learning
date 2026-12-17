@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T19:10:32.605Z",
+  "updatedAt": "2026-12-17T19:11:42.612Z",
   "problems": [
     {
       "frontendId": "169",
@@ -84,6 +84,26 @@
           "path": "0409-longest-palindrome/0409-longest-palindrome.cpp",
           "sha": "197d22c919a31b93680bd9ff3d34242a633152bc",
           "lastSyncedAt": "2026-12-17T19:07:18.234Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "889",
+      "title": "Construct Binary Tree from Preorder and Postorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-postorder-traversal",
+      "problemName": "0889-construct-binary-tree-from-preorder-and-postorder-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/",
+      "folderPath": "0889-construct-binary-tree-from-preorder-and-postorder-traversal/",
+      "readmePath": "0889-construct-binary-tree-from-preorder-and-postorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0889-construct-binary-tree-from-preorder-and-postorder-traversal.cpp",
+          "path": "0889-construct-binary-tree-from-preorder-and-postorder-traversal/0889-construct-binary-tree-from-preorder-and-postorder-traversal.cpp",
+          "sha": "7a555ee60ed890bc5aa0dc57cf20abb1a800b707",
+          "lastSyncedAt": "2026-12-17T19:11:42.612Z"
         }
       ]
     },
