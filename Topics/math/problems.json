@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T19:07:01.515Z",
+  "updatedAt": "2026-12-17T19:07:11.667Z",
   "problems": [
     {
       "frontendId": "507",
@@ -244,6 +244,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.cpp",
           "sha": "97f133d07bcca129b9ecc041d5dd3333ebb03151",
           "lastSyncedAt": "2026-12-17T19:05:01.732Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3871",
+      "title": "Count Commas in Range II",
+      "slug": "count-commas-in-range-ii",
+      "problemName": "3871-count-commas-in-range-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-commas-in-range-ii/",
+      "folderPath": "3871-count-commas-in-range-ii/",
+      "readmePath": "3871-count-commas-in-range-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3871-count-commas-in-range-ii.cpp",
+          "path": "3871-count-commas-in-range-ii/3871-count-commas-in-range-ii.cpp",
+          "sha": "dae4efe527507e5b581654ab7e98da4678bb601a",
+          "lastSyncedAt": "2026-12-17T19:07:11.667Z"
         }
       ]
     },
