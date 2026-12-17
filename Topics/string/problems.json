@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T18:42:56.631Z",
+  "updatedAt": "2026-12-17T18:43:07.288Z",
   "problems": [
+    {
+      "frontendId": "1974",
+      "title": "Minimum Time to Type Word Using Special Typewriter",
+      "slug": "minimum-time-to-type-word-using-special-typewriter",
+      "problemName": "1974-minimum-time-to-type-word-using-special-typewriter",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-time-to-type-word-using-special-typewriter/",
+      "folderPath": "1974-minimum-time-to-type-word-using-special-typewriter/",
+      "readmePath": "1974-minimum-time-to-type-word-using-special-typewriter/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1974-minimum-time-to-type-word-using-special-typewriter.cpp",
+          "path": "1974-minimum-time-to-type-word-using-special-typewriter/1974-minimum-time-to-type-word-using-special-typewriter.cpp",
+          "sha": "c757d3320566720e0d468a59735e6a109791eb1c",
+          "lastSyncedAt": "2026-12-17T18:43:07.288Z"
+        }
+      ]
+    },
     {
       "frontendId": "2027",
       "title": "Minimum Moves to Convert String",
