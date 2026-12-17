@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:15:28.419Z",
+  "updatedAt": "2026-12-17T19:15:48.558Z",
   "problems": [
     {
       "frontendId": "169",
@@ -904,6 +904,26 @@
           "path": "3684-maximize-sum-of-at-most-k-distinct-elements/3684-maximize-sum-of-at-most-k-distinct-elements.cpp",
           "sha": "84368da14e39c15302c0e23c5bf04a5d0932a270",
           "lastSyncedAt": "2026-12-17T19:06:32.820Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "3719-longest-balanced-subarray-i/",
+      "readmePath": "3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3719-longest-balanced-subarray-i.cpp",
+          "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.cpp",
+          "sha": "6f30b221a93f53277a1fd825977b3279e02dd6cb",
+          "lastSyncedAt": "2026-12-17T19:15:48.558Z"
         }
       ]
     },
