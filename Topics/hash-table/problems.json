@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T19:06:00.603Z",
+  "updatedAt": "2026-12-17T19:06:32.820Z",
   "problems": [
     {
       "frontendId": "2357",
@@ -64,6 +64,26 @@
           "path": "3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.cpp",
           "sha": "3a8d917c09ffc25342e6656a391a28a37fabe435",
           "lastSyncedAt": "2026-12-17T19:06:00.603Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3684",
+      "title": "Maximize Sum of At Most K Distinct Elements",
+      "slug": "maximize-sum-of-at-most-k-distinct-elements",
+      "problemName": "3684-maximize-sum-of-at-most-k-distinct-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-at-most-k-distinct-elements/",
+      "folderPath": "3684-maximize-sum-of-at-most-k-distinct-elements/",
+      "readmePath": "3684-maximize-sum-of-at-most-k-distinct-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3684-maximize-sum-of-at-most-k-distinct-elements.cpp",
+          "path": "3684-maximize-sum-of-at-most-k-distinct-elements/3684-maximize-sum-of-at-most-k-distinct-elements.cpp",
+          "sha": "84368da14e39c15302c0e23c5bf04a5d0932a270",
+          "lastSyncedAt": "2026-12-17T19:06:32.820Z"
         }
       ]
     }
