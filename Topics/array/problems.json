@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:00:00.067Z",
+  "updatedAt": "2026-12-17T19:00:11.624Z",
   "problems": [
     {
       "frontendId": "860",
@@ -163,7 +163,7 @@
           "filename": "1710-maximum-units-on-a-truck.cpp",
           "path": "1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck.cpp",
           "sha": "ed88c98032a1c8f783b97d13537cff1bcebab42e",
-          "lastSyncedAt": "2026-12-17T18:43:46.901Z"
+          "lastSyncedAt": "2026-12-17T19:00:11.624Z"
         }
       ]
     },
