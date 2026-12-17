@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T19:09:49.942Z",
+  "updatedAt": "2026-12-17T19:10:14.565Z",
   "problems": [
     {
       "frontendId": "148",
@@ -184,6 +184,26 @@
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp",
           "sha": "e4f14c23bfb9e07eb9dc6ed3b623ee48e2cd5359",
           "lastSyncedAt": "2026-12-17T19:09:49.942Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "372",
+      "title": "Super Pow",
+      "slug": "super-pow",
+      "problemName": "0372-super-pow",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/super-pow/",
+      "folderPath": "0372-super-pow/",
+      "readmePath": "0372-super-pow/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0372-super-pow.cpp",
+          "path": "0372-super-pow/0372-super-pow.cpp",
+          "sha": "449b6b32387188294013d8cd186d2147c20a7dc3",
+          "lastSyncedAt": "2026-12-17T19:10:14.565Z"
         }
       ]
     }
