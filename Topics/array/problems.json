@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T18:59:35.404Z",
+  "updatedAt": "2026-12-17T19:00:00.067Z",
   "problems": [
     {
       "frontendId": "860",
@@ -183,7 +183,7 @@
           "filename": "1827-minimum-operations-to-make-the-array-increasing.cpp",
           "path": "1827-minimum-operations-to-make-the-array-increasing/1827-minimum-operations-to-make-the-array-increasing.cpp",
           "sha": "93c3263c3e7f9a329eee9253fdc5c6732ffdcfab",
-          "lastSyncedAt": "2026-12-17T18:43:28.314Z"
+          "lastSyncedAt": "2026-12-17T19:00:00.067Z"
         }
       ]
     },
