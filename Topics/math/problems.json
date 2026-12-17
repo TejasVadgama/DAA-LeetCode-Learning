@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T19:03:44.470Z",
+  "updatedAt": "2026-12-17T19:03:52.287Z",
   "problems": [
     {
       "frontendId": "507",
@@ -184,6 +184,26 @@
           "path": "2591-distribute-money-to-maximum-children/2591-distribute-money-to-maximum-children.cpp",
           "sha": "b2a513aec78b8bd81fea33245a11952211987f80",
           "lastSyncedAt": "2026-12-17T19:03:44.470Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2600",
+      "title": "K Items With the Maximum Sum",
+      "slug": "k-items-with-the-maximum-sum",
+      "problemName": "2600-k-items-with-the-maximum-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/k-items-with-the-maximum-sum/",
+      "folderPath": "2600-k-items-with-the-maximum-sum/",
+      "readmePath": "2600-k-items-with-the-maximum-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2600-k-items-with-the-maximum-sum.cpp",
+          "path": "2600-k-items-with-the-maximum-sum/2600-k-items-with-the-maximum-sum.cpp",
+          "sha": "a8f230b5fa2afd00e9ab0afd6004bbecf0629cf4",
+          "lastSyncedAt": "2026-12-17T19:03:52.287Z"
         }
       ]
     }
