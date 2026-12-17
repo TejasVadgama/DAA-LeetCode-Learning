@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T19:01:47.684Z",
+  "updatedAt": "2026-12-17T19:02:01.294Z",
   "problems": [
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "0455-assign-cookies/",
+      "readmePath": "0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0455-assign-cookies.cpp",
+          "path": "0455-assign-cookies/0455-assign-cookies.cpp",
+          "sha": "4586692df1b7a6e2295b991219467c2a1f159a40",
+          "lastSyncedAt": "2026-12-17T19:02:01.294Z"
+        }
+      ]
+    },
     {
       "frontendId": "561",
       "title": "Array Partition",
