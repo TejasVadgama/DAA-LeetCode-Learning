@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T19:03:35.177Z",
+  "updatedAt": "2026-12-17T19:04:20.824Z",
   "problems": [
     {
       "frontendId": "455",
@@ -264,6 +264,26 @@
           "path": "2578-split-with-minimum-sum/2578-split-with-minimum-sum.cpp",
           "sha": "74e4f92772c80b5653f6e74e6341fbfdbc8e8f3b",
           "lastSyncedAt": "2026-12-17T19:03:35.177Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2706",
+      "title": "Buy Two Chocolates",
+      "slug": "buy-two-chocolates",
+      "problemName": "2706-buy-two-chocolates",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/buy-two-chocolates/",
+      "folderPath": "2706-buy-two-chocolates/",
+      "readmePath": "2706-buy-two-chocolates/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2706-buy-two-chocolates.cpp",
+          "path": "2706-buy-two-chocolates/2706-buy-two-chocolates.cpp",
+          "sha": "a37bb94bc2ada85a7d99daaeb43af104c246f783",
+          "lastSyncedAt": "2026-12-17T19:04:20.824Z"
         }
       ]
     }
