@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T19:13:07.324Z",
+  "updatedAt": "2026-12-17T19:13:28.830Z",
   "problems": [
     {
       "frontendId": "148",
@@ -384,6 +384,26 @@
           "path": "2343-query-kth-smallest-trimmed-number/2343-query-kth-smallest-trimmed-number.cpp",
           "sha": "3e03941e669c5638647fb3762583a98ce24c2993",
           "lastSyncedAt": "2026-12-17T19:13:07.324Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3537",
+      "title": "Fill a Special Grid",
+      "slug": "fill-a-special-grid",
+      "problemName": "3537-fill-a-special-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fill-a-special-grid/",
+      "folderPath": "3537-fill-a-special-grid/",
+      "readmePath": "3537-fill-a-special-grid/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3537-fill-a-special-grid.cpp",
+          "path": "3537-fill-a-special-grid/3537-fill-a-special-grid.cpp",
+          "sha": "edb3043432bda1dd73c996901aa83b4c02c56293",
+          "lastSyncedAt": "2026-12-17T19:13:28.830Z"
         }
       ]
     }
