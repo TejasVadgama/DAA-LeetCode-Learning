@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T19:05:49.039Z",
+  "updatedAt": "2026-12-17T19:06:00.603Z",
   "problems": [
     {
       "frontendId": "2357",
@@ -44,6 +44,26 @@
           "path": "3487-maximum-unique-subarray-sum-after-deletion/3487-maximum-unique-subarray-sum-after-deletion.cpp",
           "sha": "69531df4cdbf4d90a6c851d8e41eef35ef4ed26c",
           "lastSyncedAt": "2026-12-17T19:05:49.039Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "problemName": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+      "folderPath": "3545-minimum-deletions-for-at-most-k-distinct-characters/",
+      "readmePath": "3545-minimum-deletions-for-at-most-k-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters.cpp",
+          "path": "3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.cpp",
+          "sha": "3a8d917c09ffc25342e6656a391a28a37fabe435",
+          "lastSyncedAt": "2026-12-17T19:06:00.603Z"
         }
       ]
     }
