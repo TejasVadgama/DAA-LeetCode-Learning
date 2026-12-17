@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T18:43:07.288Z",
+  "updatedAt": "2026-12-17T18:43:16.762Z",
   "problems": [
+    {
+      "frontendId": "1903",
+      "title": "Largest Odd Number in String",
+      "slug": "largest-odd-number-in-string",
+      "problemName": "1903-largest-odd-number-in-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-odd-number-in-string/",
+      "folderPath": "1903-largest-odd-number-in-string/",
+      "readmePath": "1903-largest-odd-number-in-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1903-largest-odd-number-in-string.cpp",
+          "path": "1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.cpp",
+          "sha": "3489c2113fcf112d07de3e0f0a5c6d9121d44578",
+          "lastSyncedAt": "2026-12-17T18:43:16.762Z"
+        }
+      ]
+    },
     {
       "frontendId": "1974",
       "title": "Minimum Time to Type Word Using Special Typewriter",
