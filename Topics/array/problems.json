@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T19:19:07.430Z",
+  "updatedAt": "2026-12-17T19:19:19.470Z",
   "problems": [
     {
       "frontendId": "53",
@@ -504,6 +504,26 @@
           "path": "1013-partition-array-into-three-parts-with-equal-sum/1013-partition-array-into-three-parts-with-equal-sum.cpp",
           "sha": "c603d257ab7b4d1701101295f54b8a97c0824777",
           "lastSyncedAt": "2026-12-17T19:00:48.223Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1140",
+      "title": "Stone Game II",
+      "slug": "stone-game-ii",
+      "problemName": "1140-stone-game-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-ii/",
+      "folderPath": "1140-stone-game-ii/",
+      "readmePath": "1140-stone-game-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1140-stone-game-ii.cpp",
+          "path": "1140-stone-game-ii/1140-stone-game-ii.cpp",
+          "sha": "ad314677c51be48e743a50b7508bc98e5896ca22",
+          "lastSyncedAt": "2026-12-17T19:19:19.470Z"
         }
       ]
     },
