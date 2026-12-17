@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T19:04:32.378Z",
+  "updatedAt": "2026-12-17T19:05:01.732Z",
   "problems": [
     {
       "frontendId": "507",
@@ -224,6 +224,26 @@
           "path": "2864-maximum-odd-binary-number/2864-maximum-odd-binary-number.cpp",
           "sha": "b038e5760ba9eb7a60be92c0ba7ef01245fcbea8",
           "lastSyncedAt": "2026-12-17T19:04:32.378Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3014",
+      "title": "Minimum Number of Pushes to Type Word I",
+      "slug": "minimum-number-of-pushes-to-type-word-i",
+      "problemName": "3014-minimum-number-of-pushes-to-type-word-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/",
+      "folderPath": "3014-minimum-number-of-pushes-to-type-word-i/",
+      "readmePath": "3014-minimum-number-of-pushes-to-type-word-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3014-minimum-number-of-pushes-to-type-word-i.cpp",
+          "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.cpp",
+          "sha": "97f133d07bcca129b9ecc041d5dd3333ebb03151",
+          "lastSyncedAt": "2026-12-17T19:05:01.732Z"
         }
       ]
     }
