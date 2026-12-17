@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T19:05:13.630Z",
+  "updatedAt": "2026-12-17T19:06:00.603Z",
   "problems": [
     {
       "frontendId": "455",
@@ -304,6 +304,26 @@
           "path": "3074-apple-redistribution-into-boxes/3074-apple-redistribution-into-boxes.cpp",
           "sha": "6cdc62183650d0b51d253f2cd0ccb6afaf43124e",
           "lastSyncedAt": "2026-12-17T19:05:13.630Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "problemName": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+      "folderPath": "3545-minimum-deletions-for-at-most-k-distinct-characters/",
+      "readmePath": "3545-minimum-deletions-for-at-most-k-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters.cpp",
+          "path": "3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.cpp",
+          "sha": "3a8d917c09ffc25342e6656a391a28a37fabe435",
+          "lastSyncedAt": "2026-12-17T19:06:00.603Z"
         }
       ]
     }
