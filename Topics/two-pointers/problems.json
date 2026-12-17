@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T19:04:09.486Z",
+  "updatedAt": "2026-12-17T19:06:16.230Z",
   "problems": [
     {
       "frontendId": "455",
@@ -84,6 +84,26 @@
           "path": "2697-lexicographically-smallest-palindrome/2697-lexicographically-smallest-palindrome.cpp",
           "sha": "1421ac13d7cec3811a40a21b8e6fd513e736445a",
           "lastSyncedAt": "2026-12-17T19:04:09.486Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3633",
+      "title": "Earliest Finish Time for Land and Water Rides I",
+      "slug": "earliest-finish-time-for-land-and-water-rides-i",
+      "problemName": "3633-earliest-finish-time-for-land-and-water-rides-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/",
+      "folderPath": "3633-earliest-finish-time-for-land-and-water-rides-i/",
+      "readmePath": "3633-earliest-finish-time-for-land-and-water-rides-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3633-earliest-finish-time-for-land-and-water-rides-i.cpp",
+          "path": "3633-earliest-finish-time-for-land-and-water-rides-i/3633-earliest-finish-time-for-land-and-water-rides-i.cpp",
+          "sha": "e341972707008ca14fa4896ad6d58e31c41e653f",
+          "lastSyncedAt": "2026-12-17T19:06:16.230Z"
         }
       ]
     }
